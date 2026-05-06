@@ -5,7 +5,7 @@ Proyecto modularizado de EDA y clasificación sobre el dataset WineQT.
 ## Estructura
 
 ```
-tu-repositorio/
+-repositorio/
 ├── data/
 │   └── WineQT.csv
 ├── modelos/
