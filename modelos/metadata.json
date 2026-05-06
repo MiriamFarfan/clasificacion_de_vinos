@@ -1,0 +1,24 @@
+{
+  "mejor_modelo": "Random Forest",
+  "metricas": [
+    {
+      "modelo": "Random Forest",
+      "accuracy": 0.5490196078431373,
+      "precision": 0.5402173101886159,
+      "recall": 0.5490196078431373,
+      "f1": 0.5437649835047744,
+      "cv_f1_mean": 0.5730939251464636,
+      "cv_f1_std": 0.025959879131956024
+    },
+    {
+      "modelo": "Gradient Boosting",
+      "accuracy": 0.5196078431372549,
+      "precision": 0.5081675635963375,
+      "recall": 0.5196078431372549,
+      "f1": 0.5131690826619665,
+      "cv_f1_mean": 0.5548919313924268,
+      "cv_f1_std": 0.028286337336652773
+    }
+  ],
+  "features": []
+}
